@@ -67,7 +67,7 @@
   --shadow-hover: 0 2px 4px rgba(15, 30, 41, 0.05),
     0 24px 48px -20px rgba(15, 30, 41, 0.28);
   --shadow-lift: 0 32px 64px -28px rgba(15, 30, 41, 0.34);
-  --shadow-glow: 0 12px 32px -10px rgba(14, 165, 233, 0.42);
+  --shadow-glow: 0 12px 32px -10px rgba(2, 132, 199, 0.35);
 
   /* Light Mode Colors (Clean, Premium, Pool water) */
   --bg-primary: #f5f9fc;
@@ -84,11 +84,11 @@
   --text-muted: #4b5c6b;
   /* Cool slate grey */
   --text-faint: #7d91a1;
-  --color-accent: #0ea5e9;
-  /* Pool water blue */
-  --color-accent-hover: #0284c7;
-  --color-accent-soft: rgba(14, 165, 233, 0.10);
-  --color-accent-ring: rgba(14, 165, 233, 0.22);
+  --color-accent: #0284c7;
+  /* Soft pool water blue */
+  --color-accent-hover: #0369a1;
+  --color-accent-soft: rgba(2, 132, 199, 0.10);
+  --color-accent-ring: rgba(2, 132, 199, 0.22);
   --color-sage: #14b8a6;
   /* Turquoise / Cyan */
   --color-sage-soft: rgba(20, 184, 166, 0.12);
@@ -132,11 +132,11 @@
   /* Light water ice text */
   --text-muted: #93a5b5;
   --text-faint: #627585;
-  --color-accent: #38bdf8;
-  /* Bright sky glow */
-  --color-accent-hover: #7dd3fc;
-  --color-accent-soft: rgba(56, 189, 248, 0.14);
-  --color-accent-ring: rgba(56, 189, 248, 0.28);
+  --color-accent: #0ea5e9;
+  /* Softened sky glow */
+  --color-accent-hover: #38bdf8;
+  --color-accent-soft: rgba(14, 165, 233, 0.14);
+  --color-accent-ring: rgba(14, 165, 233, 0.28);
   --color-sage: #2dd4bf;
   /* Neon mint/teal */
   --color-sage-soft: rgba(45, 212, 191, 0.14);
@@ -149,7 +149,7 @@
   --shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.45),
     0 24px 48px -20px rgba(0, 0, 0, 0.85);
   --shadow-lift: 0 32px 64px -28px rgba(0, 0, 0, 0.9);
-  --shadow-glow: 0 12px 32px -10px rgba(56, 189, 248, 0.34);
+  --shadow-glow: 0 12px 32px -10px rgba(14, 165, 233, 0.28);
 
   --glass-bg: rgba(18, 32, 43, 0.62);
   --glass-border: rgba(255, 255, 255, 0.07);
@@ -585,7 +585,7 @@ section {
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 14px 28px -8px rgba(14, 165, 233, 0.45);
+  box-shadow: 0 14px 28px -8px rgba(2, 132, 199, 0.40);
 }
 
 .btn-primary:active {
@@ -594,14 +594,14 @@ section {
 
 /* Dark Mode Primary Button - Refined, high-contrast, non-dominant balance */
 [data-theme="dark"] .btn-primary {
-  background-image: linear-gradient(135deg, #0284c7, #0ea5e9);
+  background-image: linear-gradient(135deg, #0369a1, #0284c7);
   color: #ffffff !important;
-  box-shadow: 0 6px 20px -4px rgba(14, 165, 233, 0.35);
+  box-shadow: 0 6px 20px -4px rgba(2, 132, 199, 0.35);
 }
 
 [data-theme="dark"] .btn-primary:hover {
-  background-image: linear-gradient(135deg, #0369a1, #0284c7);
-  box-shadow: 0 10px 24px -4px rgba(14, 165, 233, 0.5);
+  background-image: linear-gradient(135deg, #075985, #0369a1);
+  box-shadow: 0 10px 24px -4px rgba(2, 132, 199, 0.45);
 }
 
 .btn-outline {
